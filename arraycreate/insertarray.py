@@ -1,0 +1,5 @@
+import array
+my_array1=array.array("i",[1,2,3,4])##time complexity O(N) Space complexity array insertion O(1)
+print(my_array1)
+my_array1.insert(2,6)
+print(my_array1)
